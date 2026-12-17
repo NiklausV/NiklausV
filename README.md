@@ -144,5 +144,3 @@ My personal portfolio, built with React and Tailwind CSS.
 </p>
 
 <p align="center"><em>Open to full-time, contract, and freelance software engineering roles.</em> ✨</p>
-
-<p align="center"><sub>Mustafa Hadi · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=niklausv">GitSkins</a></sub></p>
